@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>منيو MIO Pizza Napoletana</title><meta name="claude:search" content="Arabic restaurant menu for MIO Pizza Napoletana styled as paper receipts: 16 pizzas and the add-ons with prices. A visitor picks quantities, sees the order total on a receipt, and opens WhatsApp with the order written out."><meta name="description" content="منيو MIO Pizza Napoletana في المنصورة: 16 بيتزا والإضافات بالأسعار. للطلب 01041098496 - 01041098497">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#8f1013"><link rel="icon" href="img/favicon.png">
+<style>@font-face{font-family:Zain;src:url(fonts/zain-bold.woff) format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:Zain;src:url(fonts/zain-black.woff) format("woff");font-weight:900;font-display:swap}
+@font-face{font-family:Playpen;src:url(fonts/playpen.woff) format("woff");font-weight:800;font-display:swap}
+:root{--red:#b21619;--deep:#8f1013;--cream:#fbefe4;--ink:#1c1614;--basil:#2b432c;--rule:repeating-linear-gradient(90deg,var(--ink) 0 6px,transparent 6px 10px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--red);color:var(--ink);font:700 17px/1.45 Zain,Tahoma,sans-serif;padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+img{display:block;height:auto}ul{list-style:none}a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--basil);outline-offset:2px}
+/* the paper slip */
+.slip{position:relative;margin-inline:auto;filter:drop-shadow(0 10px 16px rgb(38 8 4/.5))}
+.paper{--r:5px;--p:19px;background:url(img/paper.webp) center/100% 100%;padding:78px 22px 26px;
+-webkit-mask:radial-gradient(circle var(--r) at 50% 0,#0000 97%,#000) 50% 0/var(--p) 51% repeat-x,radial-gradient(circle var(--r) at 50% 100%,#0000 97%,#000) 50% 100%/var(--p) 51% repeat-x;
+mask:radial-gradient(circle var(--r) at 50% 0,#0000 97%,#000) 50% 0/var(--p) 51% repeat-x,radial-gradient(circle var(--r) at 50% 100%,#0000 97%,#000) 50% 100%/var(--p) 51% repeat-x}
+.clip{position:absolute;top:-44px;left:50%;width:76px;transform:translateX(-50%)}
+.tag{text-align:center;margin-top:8px}.code{width:72%;max-width:340px;margin:0 auto}
+/* first screen: the whole menu printed as one receipt */
+header{padding:26px 16px 56px;overflow:hidden}
+.brand{width:min(230px,62vw);margin:0 auto 62px}
+.index{width:min(430px,100%)}
+h1{font-weight:900;font-size:54px;line-height:1;text-align:center}
+.sub{text-align:center;margin:4px 0 14px}
+.index h2{display:table;background:var(--basil);color:var(--cream);font-size:18px;line-height:1.3;padding:3px 14px 4px;margin:14px 0 2px;transform:rotate(-1deg);clip-path:polygon(1% 8%,38% 0,99% 6%,100% 50%,98% 96%,55% 100%,2% 94%,0 48%)}
+.index li a{display:flex;align-items:baseline;gap:8px;min-height:44px;padding-top:8px;font-size:19px}
+.index li i{flex:1;height:0;border-bottom:3px dotted rgb(28 22 20/.35)}
+.index li b{font-weight:900;font-size:23px;color:var(--red);line-height:1}
+.more{display:block;text-align:center;margin:18px 0 0;padding:12px;font-size:19px;background:var(--rule) top/100% 2px no-repeat,var(--rule) bottom/100% 2px no-repeat}
+.note{text-align:center;margin:12px 0}
+@media (prefers-reduced-motion:no-preference){.index .paper{animation:print 1.1s steps(22) both}@keyframes print{from{clip-path:inset(0 0 100%)}to{clip-path:inset(0)}}}
+/* sections */
+nav{position:sticky;top:0;z-index:5;display:flex;overflow-x:auto;background:var(--deep);color:var(--cream);scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;padding:12px 15px;min-height:48px;white-space:nowrap;border-bottom:3px solid transparent}
+nav a:first-child{margin-inline-start:auto}nav a:last-child{margin-inline-end:auto}
+nav a[aria-current]{background:var(--cream);color:var(--red)}
+nav a:focus-visible{outline-color:var(--cream);outline-offset:-4px}
+/* sections: one large poster, then the rest of the section on a single slip */
+.post{position:relative;overflow:hidden;background:#2a0c08;scroll-margin-top:52px}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.swatch{display:grid;place-items:center;background:url(img/swatch.webp) center/100% 100%}
+.swatch img{width:auto;height:auto;transform:rotate(-5deg)}
+.sec{scroll-margin-top:40px;padding-top:34px}
+.sec>h2{font-weight:900;font-size:42px;line-height:1.1;color:var(--cream);padding:0 20px 14px}
+.sec .post{container-type:inline-size}
+.sec .post h3{line-height:1}
+.sec .post .swatch{width:35cqw;height:11.7cqw}.sec .post .swatch img{max-height:7cqw;max-width:28cqw}
+.heavy{display:block;font-weight:900;font-size:calc(var(--f)*var(--k)*1cqw);line-height:1;margin-top:2cqw}
+.ing span{display:inline-block}
+.price{color:var(--red);font-family:Playpen,Zain,sans-serif;font-weight:800;white-space:nowrap}
+.sec .post .ar{font-weight:900;font-size:6.4cqw;line-height:1.2;margin-top:2.5cqw}
+.sec .post .ing{font-size:max(15px,4.2cqw);line-height:1.42;margin:1cqw 0 2cqw;text-wrap:balance}
+.sec .post .price b{font-size:14cqw;line-height:1.1}.sec .post .price span{font-size:5.2cqw}
+.sec .post .add{width:100%;height:48px;font-size:19px}.sec .post .qty{margin-top:2.5cqw;min-height:48px}
+/* a: clipped receipt in the middle */
+.v-a{--k:1;display:grid}.v-a .slip{width:72cqw;margin:19cqw auto 12cqw}.v-a .paper{padding:13cqw 4.5cqw 6cqw;text-align:center}.v-a .swatch{margin:0 auto}
+.v-a .clip{width:17cqw;top:-12cqw}.v-a .price{transform:rotate(-3deg);background:url(img/underline.webp) 50% 100%/70% auto no-repeat;padding-bottom:3cqw}
+/* b: slip dropped on one side, food left open on the other */
+.v-b,.v-b2{--k:.86;display:grid}
+.v-b .slip,.v-b2 .slip{will-change:transform;width:64cqw;margin:34cqw 0 7cqw}.v-b .slip{margin-inline-start:5cqw;transform:rotate(1.6deg)}.v-b2 .slip{margin-inline-start:31cqw;transform:rotate(-1.4deg)}
+.v-b .paper,.v-b2 .paper{padding:7cqw 5cqw 6cqw}.v-b h3,.v-b2 h3{text-align:right}.v-b .swatch,.v-b2 .swatch{margin-left:auto}
+.v-b .bg,.v-b2 .bg{object-position:50% 0}
+/* c: photo first, receipt torn off along the bottom edge */
+.v-c{--k:1.12}.v-c .bg{height:auto;aspect-ratio:1/1}
+.v-c .slip{width:100%;margin-top:66cqw}.v-c .paper{padding:6cqw 7cqw 9cqw;display:grid;grid-template-columns:1fr auto;column-gap:4cqw;align-items:end}
+.v-c .paper>*{grid-column:1/-1}.v-c h3{text-align:right}.v-c .swatch{margin-left:auto}.v-c .paper .price{grid-column:1}.v-c .paper .qty{grid-column:2;margin:0}.v-c .paper .add{padding:0 24px}
+.v-b2 .ing span{display:inline!important}.sec .add{white-space:nowrap}
+/* the slip with the other pizzas */
+.list{width:calc(100% - 28px);margin-top:-14px;z-index:1}
+.list .paper{padding:18px 16px 16px;background-size:100% 900px;background-repeat:repeat}
+.list li{display:grid;grid-template-columns:86px minmax(0,1fr);gap:14px;padding:16px 0;scroll-margin-top:56px;border-bottom:2px dashed rgb(28 22 20/.45)}
+.list li:last-child{border:0}.list li>img{width:100%}
+.list h3{font-weight:900;font-size:25px;line-height:1.15}.list .en{font-size:16px;line-height:1.3;text-align:right;color:#5d4f48}
+.list .ing{font-size:16px;line-height:1.4;margin-top:3px}
+.buy{display:flex;align-items:center;justify-content:space-between;min-height:48px;margin-top:4px}
+.list .price b{font-size:30px;line-height:1}.list .price span{font-size:17px}
+@media(prefers-reduced-motion:no-preference){.list li:target>img{animation:nudge .5s .35s}@keyframes nudge{40%{transform:rotate(-14deg) scale(1.08)}}}
+/* add-ons */
+.extras{margin-top:44px;padding:76px 14px 48px}
+.extras .slip{width:min(860px,100%)}
+.extras .swatch{width:170px;height:56px;margin:0 auto}.extras .swatch img{max-height:32px;max-width:136px}
+.xt{text-align:center;font-weight:900;font-size:46px;line-height:1.1;padding-bottom:16px;background:var(--rule) bottom/100% 2px no-repeat}
+.cols{display:grid;grid-template-columns:minmax(0,1fr);gap:0 44px}
+.extras section h3{display:grid;place-items:center;width:max-content;min-width:130px;height:46px;padding:0 24px 3px;margin:16px 0 4px;color:var(--cream);font-size:20px;background:url(img/scrap.webp) center/100% 100%}
+.extras li{display:flex;align-items:center;gap:12px;min-height:50px;font-size:19px;border-bottom:2px dotted rgb(28 22 20/.3)}
+.extras li:last-child{border:0}.extras li img{width:46px;height:40px;object-fit:contain}
+.extras li b{margin-inline-start:auto;color:var(--red);font-weight:900;font-size:24px;white-space:nowrap}.extras li small{font-size:16px}
+footer{color:var(--cream);text-align:center;padding:46px 20px 40px}
+footer .brand{margin-bottom:20px}address{font-style:normal;max-width:34ch;margin:10px auto}
+.phones{display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px;font-weight:900;font-size:28px}
+footer a{display:inline-block;padding:8px}footer a:focus-visible{outline-color:var(--cream)}
+.call{position:fixed;inset:auto 0 0;z-index:6;display:flex;justify-content:center;align-items:center;gap:12px;min-height:60px;padding-bottom:env(safe-area-inset-bottom);background:var(--basil);color:var(--cream);font-weight:900;font-size:21px;box-shadow:0 -4px 14px rgb(38 8 4/.35)}
+.call:focus-visible{outline-color:var(--cream);outline-offset:-6px}
+@media(min-width:640px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}.paper{padding-inline:36px}}
+@media(min-width:1200px){.index{width:840px}.index .paper{padding-top:80px}.index ul{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}}
+@media(min-width:1440px){.call{inset:auto auto 16px 16px;min-height:52px;padding:0 18px;font-size:18px}body{padding-bottom:0}}
+/* ordering */
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;touch-action:manipulation}
+[hidden]{display:none!important}
+.qty{display:flex;align-items:center;justify-content:center;gap:4px}
+.qty button{min-width:44px;height:44px;background:var(--basil);color:var(--cream);font-size:26px;line-height:1;font-weight:900}
+.qty button:active{background:var(--ink)}
+.qty output{min-width:38px;text-align:center;font-weight:900;font-size:24px;line-height:1}
+.mini button{font-size:24px}
+.extras li .qty{flex:none}.extras li b{margin-inline-end:4px}.extras li .mini:not([data-n="0"]) output{min-width:26px;font-size:20px}
+.extras li:has(.mini:not([data-n="0"]))>img{display:none}
+.bar{position:fixed;inset:auto 0 0;z-index:6;display:flex;background:var(--basil);box-shadow:0 -4px 14px rgb(38 8 4/.35);padding-bottom:env(safe-area-inset-bottom)}
+.bar .call{position:static;flex:1;padding:0 12px;box-shadow:none;background:none}
+.has .bar .call{flex:none;padding:0 20px;font-size:19px}.has .bar .call span{display:none}
+#open{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;min-height:60px;background:var(--cream);color:var(--red);font-weight:900;font-size:20px;padding:0 12px}
+#open b{display:grid;place-items:center;min-width:30px;height:30px;padding:0 6px;background:var(--red);color:var(--cream);border-radius:15px;font-size:18px}#open i{font-style:normal;color:var(--ink)}
+body:has(dialog[open]){overflow:hidden}
+dialog{margin:auto;width:min(480px,100vw);max-width:none;max-height:100dvh;border:0;background:none;color:inherit;overflow:auto;overscroll-behavior:contain;padding:54px 12px 20px}
+dialog::backdrop{background:rgb(42 12 8/.82)}
+dialog h2{font-weight:900;font-size:42px;line-height:1;text-align:center;margin-bottom:12px}
+#lines{background:var(--rule) top/100% 2px no-repeat;padding-top:6px}
+#lines li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:2px dotted rgb(28 22 20/.3);font-size:19px;line-height:1.25}
+#lines small{display:block;color:var(--red);font-size:17px}#lines .qty{flex:none}
+.sum{display:flex;justify-content:space-between;align-items:baseline;font-size:20px;padding:12px 0 4px}.sum b{font:800 38px/1 Playpen,Zain,sans-serif;color:var(--red)}
+#byweight{font-size:16px}
+fieldset{border:0;display:flex;margin:12px 0;border:2px solid var(--ink)}
+fieldset label{flex:1;display:grid;place-items:center;min-height:46px;cursor:pointer}fieldset input{position:absolute;opacity:0}
+fieldset label:has(:checked){background:var(--ink);color:var(--cream)}fieldset label:has(:focus-visible){outline:3px solid var(--basil);outline-offset:2px}
+.f{display:block;margin-top:10px}.f input,.f textarea{display:block;width:100%;font:inherit;font-size:18px;color:inherit;background:#fffaf4;border:2px solid var(--ink);border-radius:0;padding:9px 11px;margin-top:2px;resize:vertical}
+.f ::placeholder{color:#6d625b;opacity:1}
+#send{display:grid;place-items:center;min-height:56px;margin-top:18px;background:var(--basil);color:var(--cream);font-weight:900;font-size:21px}
+.hint{text-align:center;font-size:16px;margin-top:8px}.row{display:flex;justify-content:space-between;margin-top:6px}.row button{min-height:44px;padding:0 6px;text-decoration:underline;text-underline-offset:4px}
+#shut{position:absolute;top:10px;left:10px;width:44px;height:44px;font-size:30px;line-height:1}
+.none{display:none;text-align:center;padding:10px 0 20px}.empty .none{display:block}.empty form,.empty #lines{display:none}
+@media(min-width:1440px){.bar{inset:auto auto 16px 16px;flex-direction:column-reverse;width:276px}.bar .call,.has .bar .call{position:static;min-height:52px;font-size:18px}.has .bar .call span{display:inline}}
+.bar{white-space:nowrap}#sum{margin-inline-end:6px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media(max-width:379px){.has .bar .call{padding:0 12px;font-size:17px}#open{font-size:17px;gap:7px;padding:0 6px}fieldset label{font-size:16px}}
+.call em,.call u{font-style:normal;text-decoration:none;white-space:pre}#open{min-width:0}.sum{white-space:nowrap}
+@media(max-width:639px){.has .bar .call u{display:none}}
+@media(max-width:379px){.sum{font-size:18px}.extras li{gap:8px;font-size:18px}.extras .paper{padding-inline:16px}.extras li .qty output{min-width:22px}}
+@media(min-width:760px){.sec{max-width:1180px;margin-inline:auto;padding:48px 24px 0}.sec>h2{font-size:54px;padding-inline:0}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:0}.sec:nth-of-type(even) .post{order:2}
+.list{width:calc(100% + 22px);margin:36px -22px 0 0}.sec:nth-of-type(even) .list{margin:36px 0 0 -22px}.list .paper{padding:22px 28px}
+.solo .pair{grid-template-columns:1fr}.solo .post{container-type:normal;padding:0;display:grid;grid-template-columns:1.2fr 1fr;align-items:center;min-height:440px}
+.solo .post .bg{height:100%;aspect-ratio:auto}.solo .slip{container-type:inline-size;grid-column:2;width:auto;margin:30px 30px 30px 0}}
+@media(max-width:379px){.list .buy{margin-inline-start:-100px}}
+
+@media(max-width:759px){.v-c+.list{margin-top:14px}}
+@media(min-width:760px){.v-c+.list{width:calc(100% - 20px);margin-right:20px}.v-b .slip{margin-inline-start:10cqw}.solo .v-c .paper .add{padding:0 14px}}
+@media(max-width:379px){.sec .v-c .paper .add{padding:0 12px;font-size:17px}}
+</style></head><body>
+<header id="top"><img class="brand" src="img/logo.webp" alt="MIO Pizza Napoletana" width="640" height="118">
+<div class="slip index"><div class="paper"><h1>المنيو</h1><p class="sub">اختار بيتزتك وادوس عليها</p><h2>الكلاسيكيات</h2><ul><li><a href="#classic-margherita"><span>مارجريتا كلاسيك</span><i></i><b>190</b></a></li><li><a href="#verde-veggie"><span>فيردي فيجي</span><i></i><b>220</b></a></li><li><a href="#honey-pepperoni"><span>هوني بيبروني</span><i></i><b>250</b></a></li><li><a href="#four-cheese-bouquet"><span>فور تشيز بوكيه</span><i></i><b>280</b></a></li><li><a href="#truffle-pizza"><span>بيتزا الترافل</span><i></i><b>320</b></a></li></ul><h2>الدجاج</h2><ul><li><a href="#pesto-speciale"><span>بيستو سبيشيال</span><i></i><b>270</b></a></li><li><a href="#chicken-bbq"><span>تشيكن باربيكيو</span><i></i><b>295</b></a></li><li><a href="#ranch-elegance"><span>رانش إليجانس</span><i></i><b>300</b></a></li><li><a href="#chicken-funghi"><span>تشيكن آند فونجي</span><i></i><b>310</b></a></li></ul><h2>لحوم وسجق</h2><ul><li><a href="#royal-supreme"><span>رويال سوبريم</span><i></i><b>280</b></a></li><li><a href="#smoked-duo"><span>سموكد ديو</span><i></i><b>300</b></a></li><li><a href="#doner-kebab"><span>كباب ميكس تركي إيطالي</span><i></i><b>310</b></a></li><li><a href="#salsiccia-cremosa"><span>سالسيتشا كريموزا</span><i></i><b>340</b></a></li></ul><h2>من البحر</h2><ul><li><a href="#shrimp-pizza"><span>بيتزا الجمبري</span><i></i><b>480</b></a></li><li><a href="#tuna-special"><span>بيتزا التونة</span><i></i><b>330</b></a></li></ul><h2>الحلو</h2><ul><li><a href="#nutella-paradise"><span>نوتيلا بارادايس</span><i></i><b>280</b></a></li></ul>
+<a class="more" href="#add-ons">الإضافات والمشروبات</a><p class="note">كل الأسعار بالجنيه</p><img class="code" src="img/barcode.webp" alt="" width="890" height="170"><p class="tag">بيتزا نابوليتانا بجد.</p></div>
+<img class="clip" src="img/clip.webp" alt="" width="240" height="329"></div></header>
+<nav aria-label="أقسام المنيو"><a href="#classics">الكلاسيكيات</a><a href="#chicken">الدجاج</a><a href="#meat">لحوم وسجق</a><a href="#sea">من البحر</a><a href="#sweet">الحلو</a><a href="#add-ons">الإضافات</a></nav>
+<main><section class="sec" id="classics" data-sec="classics"><h2>الكلاسيكيات</h2><div class="pair"><article class="post v-a" id="classic-margherita"><img class="bg" src="img/bg-classic-margherita.webp" alt="" width="1000" height="1250" loading="lazy" decoding="async">
+<div class="slip"><div class="paper"><h3 dir="ltr" aria-label="Classic Margherita"><span class="swatch"><img src="img/w-classic.webp" alt="" width="527" height="130" loading="lazy"></span><span class="heavy" style="--f:9.71">MARGHERITA</span></h3>
+<p class="ar">مارجريتا كلاسيك</p><p class="ing"><span>صلصة طماطم،</span> <span>موزاريلا فريش،</span> <span>ريحان طازج،</span> <span>بارميزان</span></p><p class="price"><b>190</b> <span>جنيه</span></p><div class="qty" data-id="classic-margherita" data-ar="مارجريتا كلاسيك" data-en="Classic Margherita" data-price="190"></div></div><img class="clip" src="img/clip.webp" alt="" width="240" height="329" loading="lazy"></div></article><div class="slip list"><ul class="paper"><li id="verde-veggie"><img src="img/st-verde-veggie.webp" alt="" width="280" height="280" loading="lazy"><div><h3>فيردي فيجي</h3><p class="en" dir="ltr">Verde Veggie</p><p class="ing"><span>صلصة طماطم،</span> <span>موزاريلا فريش،</span> <span>مشروم،</span> <span>فلفل ألوان،</span> <span>بصل،</span> <span>طماطم،</span> <span>زيتون</span></p><div class="buy"><p class="price"><b>220</b> <span>جنيه</span></p><div class="qty mini" data-id="verde-veggie" data-ar="فيردي فيجي" data-en="Verde Veggie" data-price="220"></div></div></div></li><li id="honey-pepperoni"><img src="img/st-honey-pepperoni.webp" alt="" width="280" height="280" loading="lazy"><div><h3>هوني بيبروني</h3><p class="en" dir="ltr">Honey Pepperoni</p><p class="ing"><span>صلصة طماطم،</span> <span>موزاريلا فريش،</span> <span>بيبروني،</span> <span>زيتون،</span> <span>هوت هاني</span></p><div class="buy"><p class="price"><b>250</b> <span>جنيه</span></p><div class="qty mini" data-id="honey-pepperoni" data-ar="هوني بيبروني" data-en="Honey Pepperoni" data-price="250"></div></div></div></li><li id="four-cheese-bouquet"><img src="img/st-four-cheese-bouquet.webp" alt="" width="280" height="280" loading="lazy"><div><h3>فور تشيز بوكيه</h3><p class="en" dir="ltr">Four Cheese Bouquet</p><p class="ing"><span>صلصة طماطم،</span> <span>موزاريلا طبيعية،</span> <span>شيدر،</span> <span>بلو تشيز،</span> <span>بارميزان</span></p><div class="buy"><p class="price"><b>280</b> <span>جنيه</span></p><div class="qty mini" data-id="four-cheese-bouquet" data-ar="فور تشيز بوكيه" data-en="Four Cheese Bouquet" data-price="280"></div></div></div></li><li id="truffle-pizza"><img src="img/st-truffle-pizza.webp" alt="" width="280" height="280" loading="lazy"><div><h3>بيتزا الترافل</h3><p class="en" dir="ltr">Truffle Pizza</p><p class="ing"><span>صوص ترافل كريمي،</span> <span>جبنة موزاريلا مبشورة،</span> <span>وماشروم فريش</span></p><div class="buy"><p class="price"><b>320</b> <span>جنيه</span></p><div class="qty mini" data-id="truffle-pizza" data-ar="بيتزا الترافل" data-en="Truffle Pizza" data-price="320"></div></div></div></li></ul></div></div></section><section class="sec" id="chicken" data-sec="chicken"><h2>الدجاج</h2><div class="pair"><article class="post v-b" id="pesto-speciale"><img class="bg" src="img/bg-pesto-speciale.webp" alt="" width="1000" height="1250" loading="lazy" decoding="async">
+<div class="slip"><div class="paper"><h3 dir="ltr" aria-label="Pesto Speciale"><span class="swatch"><img src="img/w-pesto.webp" alt="" width="405" height="128" loading="lazy"></span><span class="heavy" style="--f:13.88">SPECIALE</span></h3>
+<p class="ar">بيستو سبيشيال</p><p class="ing"><span>صوص بيستو،</span> <span>موزاريلا فريش،</span> <span>دجاج،</span> <span>طماطم</span></p><p class="price"><b>270</b> <span>جنيه</span></p><div class="qty" data-id="pesto-speciale" data-ar="بيستو سبيشيال" data-en="Pesto Speciale" data-price="270"></div></div></div></article><div class="slip list"><ul class="paper"><li id="chicken-bbq"><img src="img/st-chicken-bbq.webp" alt="" width="280" height="280" loading="lazy"><div><h3>تشيكن باربيكيو</h3><p class="en" dir="ltr">Chicken BBQ</p><p class="ing"><span>صوص كريمة،</span> <span>موزاريلا طبيعية،</span> <span>فراخ متبلة بالتتبيلة الإيطالية،</span> <span>صوص باربيكيو</span></p><div class="buy"><p class="price"><b>295</b> <span>جنيه</span></p><div class="qty mini" data-id="chicken-bbq" data-ar="تشيكن باربيكيو" data-en="Chicken BBQ" data-price="295"></div></div></div></li><li id="ranch-elegance"><img src="img/st-ranch-elegance.webp" alt="" width="280" height="280" loading="lazy"><div><h3>رانش إليجانس</h3><p class="en" dir="ltr">Ranch Elegance</p><p class="ing"><span>صوص أبيض،</span> <span>موزاريلا طبيعية،</span> <span>دجاج،</span> <span>زيتون،</span> <span>رانش</span></p><div class="buy"><p class="price"><b>300</b> <span>جنيه</span></p><div class="qty mini" data-id="ranch-elegance" data-ar="رانش إليجانس" data-en="Ranch Elegance" data-price="300"></div></div></div></li><li id="chicken-funghi"><img src="img/st-chicken-funghi.webp" alt="" width="280" height="280" loading="lazy"><div><h3>تشيكن آند فونجي</h3><p class="en" dir="ltr">Chicken &amp; Funghi</p><p class="ing"><span>صوص كريمة،</span> <span>موزاريلا فريش،</span> <span>دجاج،</span> <span>مشروم</span></p><div class="buy"><p class="price"><b>310</b> <span>جنيه</span></p><div class="qty mini" data-id="chicken-funghi" data-ar="تشيكن آند فونجي" data-en="Chicken &amp; Funghi" data-price="310"></div></div></div></li></ul></div></div></section><section class="sec" id="meat" data-sec="meat"><h2>لحوم وسجق</h2><div class="pair"><article class="post v-c" id="doner-kebab"><img class="bg" src="img/bg-doner-kebab.webp" alt="" width="1000" height="1250" loading="lazy" decoding="async">
+<div class="slip"><div class="paper"><h3 dir="ltr" aria-label="Doner Kebab"><span class="swatch"><img src="img/w-doner.webp" alt="" width="455" height="137" loading="lazy"></span><span class="heavy" style="--f:15.00">KEBAB</span></h3>
+<p class="ar">كباب ميكس تركي إيطالي</p><p class="ing"><span>صوص طماطم إيطالي،</span> <span>موزاريلا طبيعية،</span> <span>دونر كباب تركي،</span> <span>شيدر،</span> <span>صوص باربيكيو</span></p><p class="price"><b>310</b> <span>جنيه</span></p><div class="qty" data-id="doner-kebab" data-ar="كباب ميكس تركي إيطالي" data-en="Doner Kebab" data-price="310"></div></div></div></article><div class="slip list"><ul class="paper"><li id="royal-supreme"><img src="img/st-royal-supreme.webp" alt="" width="280" height="280" loading="lazy"><div><h3>رويال سوبريم</h3><p class="en" dir="ltr">Royal Supreme</p><p class="ing"><span>صلصة طماطم،</span> <span>موزاريلا فريش،</span> <span>بيبروني،</span> <span>تركي مدخن،</span> <span>دونر كباب،</span> <span>مشروم،</span> <span>فلفل،</span> <span>بصل،</span> <span>زيتون</span></p><div class="buy"><p class="price"><b>280</b> <span>جنيه</span></p><div class="qty mini" data-id="royal-supreme" data-ar="رويال سوبريم" data-en="Royal Supreme" data-price="280"></div></div></div></li><li id="smoked-duo"><img src="img/st-smoked-duo.webp" alt="" width="280" height="280" loading="lazy"><div><h3>سموكد ديو</h3><p class="en" dir="ltr">Smoked Duo</p><p class="ing"><span>صوص أبيض،</span> <span>موزاريلا طبيعية،</span> <span>تركي مدخن،</span> <span>دجاج،</span> <span>شيدر</span></p><div class="buy"><p class="price"><b>300</b> <span>جنيه</span></p><div class="qty mini" data-id="smoked-duo" data-ar="سموكد ديو" data-en="Smoked Duo" data-price="300"></div></div></div></li><li id="salsiccia-cremosa"><img src="img/st-salsiccia-cremosa.webp" alt="" width="280" height="280" loading="lazy"><div><h3>سالسيتشا كريموزا</h3><p class="en" dir="ltr">Salsiccia Cremosa</p><p class="ing"><span>صوص مارينارا إيطالي،</span> <span>موزاريلا مبشورة،</span> <span>سجق سالسيتشا إيطالي،</span> <span>بصل أحمر،</span> <span>فلفل ألوان،</span> <span>جبنة كريمي</span></p><div class="buy"><p class="price"><b>340</b> <span>جنيه</span></p><div class="qty mini" data-id="salsiccia-cremosa" data-ar="سالسيتشا كريموزا" data-en="Salsiccia Cremosa" data-price="340"></div></div></div></li></ul></div></div></section><section class="sec" id="sea" data-sec="sea"><h2>من البحر</h2><div class="pair"><article class="post v-b2" id="shrimp-pizza"><img class="bg" src="img/bg-shrimp-pizza.webp" alt="" width="1000" height="1250" loading="lazy" decoding="async">
+<div class="slip"><div class="paper"><h3 dir="ltr" aria-label="Shrimp Pizza"><span class="swatch"><img src="img/w-shrimp.webp" alt="" width="443" height="138" loading="lazy"></span><span class="heavy" style="--f:15.00">PIZZA</span></h3>
+<p class="ar">بيتزا الجمبري</p><p class="ing"><span>جمبري بتتبيلة إيطالية،</span> <span>صوص البيسك والكريمة،</span> <span>موزاريلا،</span> <span>طماطم متبلة على الطريقة الإيطالية</span></p><p class="price"><b>480</b> <span>جنيه</span></p><div class="qty" data-id="shrimp-pizza" data-ar="بيتزا الجمبري" data-en="Shrimp Pizza" data-price="480"></div></div></div></article><div class="slip list"><ul class="paper"><li id="tuna-special"><img src="img/st-tuna-special.webp" alt="" width="280" height="280" loading="lazy"><div><h3>بيتزا التونة</h3><p class="en" dir="ltr">Tuna Special</p><p class="ing"><span>صوص طماطم إيطالي،</span> <span>موزاريلا طبيعية،</span> <span>تونة،</span> <span>بصل،</span> <span>فلفل ألوان،</span> <span>زيتون</span></p><div class="buy"><p class="price"><b>330</b> <span>جنيه</span></p><div class="qty mini" data-id="tuna-special" data-ar="بيتزا التونة" data-en="Tuna Special" data-price="330"></div></div></div></li></ul></div></div></section><section class="sec solo" id="sweet" data-sec="sweet"><h2>الحلو</h2><div class="pair"><article class="post v-c" id="nutella-paradise"><img class="bg" src="img/bg-nutella-paradise.webp" alt="" width="1000" height="1250" loading="lazy" decoding="async">
+<div class="slip"><div class="paper"><h3 dir="ltr" aria-label="Nutella Paradise"><span class="swatch"><img src="img/w-nutella.webp" alt="" width="570" height="129" loading="lazy"></span><span class="heavy" style="--f:12.84">PARADISE</span></h3>
+<p class="ar">نوتيلا بارادايس</p><p class="ing"><span>نوتيلا،</span> <span>مارشميلو</span></p><p class="price"><b>280</b> <span>جنيه</span></p><div class="qty" data-id="nutella-paradise" data-ar="نوتيلا بارادايس" data-en="Nutella Paradise" data-price="280"></div></div></div></article></div></section>
+<section class="post extras" id="add-ons" data-sec="add-ons"><img class="bg" src="img/bg-add-ons.webp" alt="" width="1000" height="1250" loading="lazy">
+<div class="slip"><div class="paper"><h2 class="xt"><span class="swatch" aria-hidden="true"><img src="img/w-addons.webp" alt="" width="618" height="130" loading="lazy"></span><span>الإضافات</span></h2><div class="cols"><div><section><h3>الجبن</h3><ul><li><img src="img/ao-extramozzarella.webp" alt="" width="44" height="44" loading="lazy"><span>موزاريلا إضافية</span><b>30</b><div class="qty mini" data-id="ao-extramozzarella" data-ar="موزاريلا إضافية" data-en="" data-price="30"></div></li><li><img src="img/ao-cheddarcheese.webp" alt="" width="44" height="44" loading="lazy"><span>جبنة شيدر</span><b>40</b><div class="qty mini" data-id="ao-cheddarcheese" data-ar="جبنة شيدر" data-en="" data-price="40"></div></li><li><img src="img/ao-roquefort.webp" alt="" width="44" height="44" loading="lazy"><span>ريكفورد</span><b>35</b><div class="qty mini" data-id="ao-roquefort" data-ar="ريكفورد" data-en="" data-price="35"></div></li><li><img src="img/ao-parmigiano.webp" alt="" width="44" height="44" loading="lazy"><span>بارميجانو</span><b>40</b><div class="qty mini" data-id="ao-parmigiano" data-ar="بارميجانو" data-en="" data-price="40"></div></li><li><img src="img/ao-italianburrata.webp" alt="" width="44" height="44" loading="lazy"><span>جبنة بوراتا إيطالي</span><b><small>حتى</small> 200</b><div class="qty mini" data-id="ao-italianburrata" data-ar="جبنة بوراتا إيطالي" data-en="" data-price="0"></div></li><li><img src="img/ao-stracciatella.webp" alt="" width="44" height="44" loading="lazy"><span>ستراتشاتيلا</span><b>50</b><div class="qty mini" data-id="ao-stracciatella" data-ar="ستراتشاتيلا" data-en="" data-price="50"></div></li><li><img src="img/ao-italianbuffalomozzarella.webp" alt="" width="44" height="44" loading="lazy"><span>بافلو موزاريلا إيطالي</span><b>40</b><div class="qty mini" data-id="ao-italianbuffalomozzarella" data-ar="بافلو موزاريلا إيطالي" data-en="" data-price="40"></div></li></ul></section><section><h3>اللحوم والدواجن</h3><ul><li><img src="img/ao-pepperoni.webp" alt="" width="44" height="44" loading="lazy"><span>بيبروني</span><b>40</b><div class="qty mini" data-id="ao-pepperoni" data-ar="بيبروني" data-en="" data-price="40"></div></li><li><img src="img/ao-italianseasonedchicken.webp" alt="" width="44" height="44" loading="lazy"><span>تشيكن تتبيلة إيطالي</span><b>45</b><div class="qty mini" data-id="ao-italianseasonedchicken" data-ar="تشيكن تتبيلة إيطالي" data-en="" data-price="45"></div></li><li><img src="img/ao-donerkebab.webp" alt="" width="44" height="44" loading="lazy"><span>دونر كباب</span><b>60</b><div class="qty mini" data-id="ao-donerkebab" data-ar="دونر كباب" data-en="" data-price="60"></div></li><li><img src="img/ao-smokedturkey.webp" alt="" width="44" height="44" loading="lazy"><span>تركي مدخن</span><b>35</b><div class="qty mini" data-id="ao-smokedturkey" data-ar="تركي مدخن" data-en="" data-price="35"></div></li></ul></section><section><h3>الأطباق الجانبية</h3><ul><li><img src="img/ao-frenchfries.webp" alt="" width="44" height="44" loading="lazy"><span>بطاطس</span><b>40</b><div class="qty mini" data-id="ao-frenchfries" data-ar="بطاطس" data-en="" data-price="40"></div></li><li><img src="img/ao-potatowedges.webp" alt="" width="44" height="44" loading="lazy"><span>ودجز</span><b>60</b><div class="qty mini" data-id="ao-potatowedges" data-ar="ودجز" data-en="" data-price="60"></div></li></ul></section></div><div><section><h3>الخضروات</h3><ul><li><img src="img/ao-redonion.webp" alt="" width="44" height="44" loading="lazy"><span>بصل</span><b>10</b><div class="qty mini" data-id="ao-redonion" data-ar="بصل" data-en="" data-price="10"></div></li><li><img src="img/ao-mixedbellpeppers.webp" alt="" width="44" height="44" loading="lazy"><span>فلفل ألوان</span><b>15</b><div class="qty mini" data-id="ao-mixedbellpeppers" data-ar="فلفل ألوان" data-en="" data-price="15"></div></li><li><img src="img/ao-blackolives.webp" alt="" width="44" height="44" loading="lazy"><span>زيتون أسود</span><b>15</b><div class="qty mini" data-id="ao-blackolives" data-ar="زيتون أسود" data-en="" data-price="15"></div></li><li><img src="img/ao-jalapeo.webp" alt="" width="44" height="44" loading="lazy"><span>هالبينو</span><b>10</b><div class="qty mini" data-id="ao-jalapeo" data-ar="هالبينو" data-en="" data-price="10"></div></li><li><img src="img/ao-tomato.webp" alt="" width="44" height="44" loading="lazy"><span>طماطم</span><b>5</b><div class="qty mini" data-id="ao-tomato" data-ar="طماطم" data-en="" data-price="5"></div></li><li><img src="img/ao-mushroom.webp" alt="" width="44" height="44" loading="lazy"><span>مشروم</span><b>30</b><div class="qty mini" data-id="ao-mushroom" data-ar="مشروم" data-en="" data-price="30"></div></li></ul></section><section><h3>الصوصات</h3><ul><li><img src="img/ao-bbqsauce.webp" alt="" width="44" height="44" loading="lazy"><span>صوص باربكيو</span><b>25</b><div class="qty mini" data-id="ao-bbqsauce" data-ar="صوص باربكيو" data-en="" data-price="25"></div></li><li><img src="img/ao-hothoneysauce.webp" alt="" width="44" height="44" loading="lazy"><span>صوص هوت هاني</span><b>20</b><div class="qty mini" data-id="ao-hothoneysauce" data-ar="صوص هوت هاني" data-en="" data-price="20"></div></li><li><img src="img/ao-tomatomarinara.webp" alt="" width="44" height="44" loading="lazy"><span>صوص مارينارا طماطم</span><b>25</b><div class="qty mini" data-id="ao-tomatomarinara" data-ar="صوص مارينارا طماطم" data-en="" data-price="25"></div></li><li><img src="img/ao-ranchsauce.webp" alt="" width="44" height="44" loading="lazy"><span>صوص رانش</span><b>25</b><div class="qty mini" data-id="ao-ranchsauce" data-ar="صوص رانش" data-en="" data-price="25"></div></li><li><img src="img/ao-basilpesto.webp" alt="" width="44" height="44" loading="lazy"><span>صوص بيستو</span><b>25</b><div class="qty mini" data-id="ao-basilpesto" data-ar="صوص بيستو" data-en="" data-price="25"></div></li></ul></section><section><h3>المشروبات</h3><ul><li><img src="img/ao-cola.webp" alt="" width="44" height="44" loading="lazy"><span>كولا عادي</span><b>25</b><div class="qty mini" data-id="ao-cola" data-ar="كولا عادي" data-en="" data-price="25"></div></li><li><img src="img/ao-dietcola.webp" alt="" width="44" height="44" loading="lazy"><span>كولا دايت</span><b>25</b><div class="qty mini" data-id="ao-dietcola" data-ar="كولا دايت" data-en="" data-price="25"></div></li></ul></section></div></div>
+<p class="note">كل الأسعار بالجنيه، والبوراتا حسب الوزن</p></div><img class="clip" src="img/clip.webp" alt="" width="240" height="329" loading="lazy"></div></section></main>
+<footer><img class="brand" src="img/logo.webp" alt="" width="640" height="118" loading="lazy"><p class="phones"><a dir="ltr" href="tel:+201041098496">01041098496</a><a dir="ltr" href="tel:+201041098497">01041098497</a></p><address>المنصورة – ش 6 أكتوبر، متفرع من أحمد ماهر، بجوار مسجد 6 أكتوبر</address><a dir="ltr" href="https://www.instagram.com/mio.pizza.eg">@mio.pizza.eg</a></footer>
+<div class="bar"><button id="open" type="button" hidden>شوف طلبك <b></b><i></i></button><a class="call" data-primary href="tel:+201041098496" aria-label="اتصل واطلب 01041098496"><em>اتصل<u> واطلب</u></em> <span dir="ltr">01041098496</span></a></div>
+<dialog id="order" aria-labelledby="ot" data-wa="201041098496"><div class="slip"><div class="paper"><h2 id="ot">طلبك</h2><p class="none">لسه ما اخترتش حاجة. ارجع للمنيو ودوس «ضيف للطلب».</p><ul id="lines"></ul>
+<form><p class="sum"><span>إجمالي الأصناف</span><span><b id="sum"></b> جنيه</span></p><p id="byweight" hidden>البوراتا سعرها حسب الوزن، ومش محسوبة في الإجمالي.</p>
+<fieldset aria-label="طريقة الاستلام"><label><input type="radio" name="way" value="توصيل" checked>توصيل</label><label><input type="radio" name="way" value="استلام من الفرع">استلام من الفرع</label></fieldset>
+<label class="f">الاسم (اختياري)<input id="f-name" name="name" autocomplete="name" maxlength="60"></label>
+<label class="f" id="addr">العنوان (اختياري)<textarea id="f-address" name="address" rows="2" autocomplete="street-address" maxlength="250"></textarea></label>
+<label class="f">ملاحظات (اختياري)<textarea id="f-notes" name="notes" rows="2" maxlength="250" placeholder="مثلًا: الموزاريلا الإضافية على المارجريتا"></textarea></label>
+<a id="send" target="_blank" rel="noopener" href="https://wa.me/201041098496">ابعت الطلب على واتساب</a><p class="hint">واتساب هيفتح والطلب مكتوب، ودوس إرسال هناك.</p>
+<p class="row"><button type="button" id="back">كمّل اختيار</button><button type="button" id="clear">امسح الطلب</button></p></form></div><img class="clip" src="img/clip.webp" alt="" width="240" height="329">
+<button type="button" id="shut" aria-label="اقفل الطلب">×</button></div></dialog>
+<script>(()=>{const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],KEY='mio-order';
+// section tabs follow the scroll
+const N=$('nav'),V=new Map,O=new IntersectionObserver(E=>{for(const e of E)V.set(e.target,e.isIntersecting);const t=[...V].find(v=>v[1]),k=t?t[0].dataset.sec:'';
+for(const a of N.children){const on=a.hash==='#'+k;if(on&&!a.hasAttribute('aria-current')){a.setAttribute('aria-current','true');N.scrollTo({left:a.offsetLeft-(N.clientWidth-a.offsetWidth)/2,behavior:'smooth'})}else if(!on)a.removeAttribute('aria-current')}},{rootMargin:'-35% 0px -60% 0px'});
+$$('[data-sec]').forEach(s=>O.observe(s));
+// the order: names and prices always come from the page, only quantities are remembered
+const M=new Map($$('.qty[data-id]').map(q=>[q.dataset.id,{ar:q.dataset.ar,en:q.dataset.en,p:+q.dataset.price}])),C=new Map,D=$('#order'),F=D.querySelector('form'),esc=s=>s.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+try{for(const [k,n] of Object.entries(JSON.parse(localStorage.getItem(KEY))||{}))if(M.has(k)&&Number.isInteger(n)&&n>0&&n<100)C.set(k,n)}catch{}
+const step=(k,n)=>{const a=esc(M.get(k).ar);return `<button type="button" data-d="-1" data-k="${k}" aria-label="قلّل ${a}">−</button><output>${n}</output><button type="button" data-d="1" data-k="${k}" aria-label="زوّد ${a}">+</button>`};
+const cost=(k,n)=>M.get(k).p?M.get(k).p*n+' جنيه':'السعر حسب الوزن';
+function message(sum,open){const f=new FormData(F),g=n=>(f.get(n)||'').trim(),d=g('way'),L=['طلب من منيو MIO',''];
+for(const [k,n] of C){const m=M.get(k);L.push(`${n} × ${m.ar}${m.en?` (${m.en})`:''}: ${cost(k,n)}`)}
+L.push('',`إجمالي الأصناف: ${sum} جنيه${open?' + البوراتا حسب الوزن':''}`,`الطلب: ${d}`);
+if(g('name'))L.push(`الاسم: ${g('name')}`);if(d==='توصيل'&&g('address'))L.push(`العنوان: ${g('address')}`);if(g('notes'))L.push(`ملاحظات: ${g('notes')}`);return L.join('\n')}
+function link(){let s=0,o=false;for(const [k,n] of C){s+=M.get(k).p*n;o||=!M.get(k).p}
+$('#send').href='https://wa.me/'+D.dataset.wa+'?text='+encodeURIComponent(message(s,o));$('#addr').hidden=new FormData(F).get('way')!=='توصيل';return[s,o]}
+function draw(){for(const q of $$('.qty[data-id]')){const k=q.dataset.id,n=C.get(k)||0,was=q.dataset.n;if(was===String(n))continue;q.dataset.n=n;q.innerHTML=n?step(k,n):`<button type="button" class="add" data-d="1" data-k="${k}" aria-label="ضيف ${esc(M.get(k).ar)} للطلب">${q.classList.contains('mini')?'+':'ضيف للطلب'}</button>`}
+const[s,o]=link(),c=[...C.values()].reduce((a,b)=>a+b,0);
+$('#lines').innerHTML=[...C].map(([k,n])=>`<li><span>${esc(M.get(k).ar)}<small>${cost(k,n)}</small></span><div class="qty mini on">${step(k,n)}</div></li>`).join('');
+$('#sum').textContent=s;$('#byweight').hidden=!o;$('#open').hidden=!c;$('#open').querySelector('b').textContent=c;$('#open').querySelector('i').textContent=s+' جنيه';document.body.classList.toggle('has',!!c);
+D.classList.toggle('empty',!c);try{localStorage.setItem(KEY,JSON.stringify(Object.fromEntries(C)))}catch{}}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;const k=b.dataset.k,d=b.dataset.d,box=b.closest('#lines')?'#lines':`.qty[data-id="${k}"]`,n=Math.min(99,Math.max(0,(C.get(k)||0)+ +d));n?C.set(k,n):C.delete(k);draw();
+($(`${box} [data-k="${k}"][data-d="${d}"]`)||$(`${box} [data-k="${k}"]`)||$('#shut')).focus({preventScroll:true})});
+$('#open').onclick=()=>{D.showModal();D.scrollTop=0};$('#shut').onclick=$('#back').onclick=()=>D.close();D.addEventListener('click',e=>{if(e.target===D)D.close()});
+$('#clear').onclick=()=>{C.clear();draw()};F.addEventListener('input',link);F.addEventListener('submit',e=>e.preventDefault());draw();
+// keep typed details when a hosted preview reloads itself
+const H=window.claude?.hot;H?.snapshot?.(()=>Object.fromEntries(new FormData(F)));H?.ready?.(d=>{for(const k of ['way','name','address','notes'])if(d?.[k])F.elements[k].value=d[k];link()})})();
+</script></body></html>
