@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>منيو MIO Pizza Napoletana</title><meta name="claude:search" content="Arabic restaurant menu for MIO Pizza Napoletana styled as paper receipts: 16 pizzas and the add-ons with prices. A visitor picks quantities, sees the order total on a receipt, and opens WhatsApp with the order written out."><meta name="description" content="منيو MIO Pizza Napoletana في المنصورة: 16 بيتزا والإضافات بالأسعار. للطلب 01041098496 - 01041098497">
-<meta name="robots" content="noindex"><meta name="theme-color" content="#8f1013"><link rel="icon" href="img/favicon.png">
+<meta name="theme-color" content="#8f1013"><link rel="icon" href="img/favicon.png">
 <style>@font-face{font-family:Zain;src:url(fonts/zain-bold.woff) format("woff");font-weight:700;font-display:swap}
 @font-face{font-family:Zain;src:url(fonts/zain-black.woff) format("woff");font-weight:900;font-display:swap}
 @font-face{font-family:Playpen;src:url(fonts/playpen.woff) format("woff");font-weight:800;font-display:swap}
@@ -207,6 +207,17 @@ svg{width:18px;height:18px;flex:none}
 @media(max-width:479px){.ms{grid-template-columns:1fr}}.sum{gap:10px}
 @media(max-width:379px){.sum b{font-size:32px}.top:has(.mix){grid-template-columns:110px minmax(0,1fr)}}
 @media(min-width:760px){.mixes .list{width:100%;margin:0}.mixes ul{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}.mixes .list li{border:0;grid-template-columns:150px minmax(0,1fr)}.mixes+.sec .post{order:0}}
+/* order total and send button stay in view while the order scrolls */
+#order{scroll-padding:60px 0 110px}#ot:focus{outline:0}
+.pay{position:sticky;bottom:-20px;z-index:1;display:flex;align-items:center;gap:14px;margin-top:16px;padding:12px 0;background:var(--rule) top/100% 2px no-repeat #efe4d5;box-shadow:-40px 0 #efe4d5,40px 0 #efe4d5;clip-path:inset(0 -40px)}
+.pay .sum{display:block;flex:none;padding:0;font-size:16px;line-height:1.25}.pay .sum>span{display:block}.pay .sum b{font-size:30px}
+.pay #send{flex:1;margin:0;padding:6px 8px;font-size:19px;line-height:1.2;text-align:center;text-wrap:balance}
+#phone-err{margin-top:10px}
+.list .price{margin-top:6px}
+footer a{padding-block:10px}
+.acts{container-type:inline-size}.acts .opt{gap:4px}
+@container (max-width:235px){.acts .opt svg{display:none}}
+@media(min-width:380px) and (max-width:759px){.list .acts{grid-template-columns:1.18fr 1fr 1fr}.list .acts .add{font-size:17px}}
 </style></head><body>
 <header id="top"><img class="brand" src="img/logo.webp" alt="MIO Pizza Napoletana" width="640" height="118">
 <div class="slip index"><div class="paper"><h1>المنيو</h1><p class="sub">اختار بيتزتك وادوس عليها</p><h2>اللحوم</h2><ul><li><a href="#honey-pepperoni"><span>هوني بيبروني</span><i></i><b>250</b></a></li><li><a href="#royal-supreme"><span>رويال سوبريم</span><i></i><b>280</b></a></li><li><a href="#doner-kebab"><span>كباب ميكس تركي إيطالي</span><i></i><b>310</b></a></li><li><a href="#salsiccia-cremosa"><span>سالسيتشا كريموزا</span><i></i><b>340</b></a></li></ul><h2>الفراخ</h2><ul><li><a href="#pesto-speciale"><span>بيستو سبيشيال</span><i></i><b>270</b></a></li><li><a href="#chicken-bbq"><span>تشيكن باربيكيو</span><i></i><b>295</b></a></li><li><a href="#ranch-elegance"><span>رانش إليجانس</span><i></i><b>300</b></a></li><li><a href="#smoked-duo"><span>سموكد ديو</span><i></i><b>300</b></a></li><li><a href="#chicken-funghi"><span>تشيكن آند فونجي</span><i></i><b>310</b></a></li></ul><h2>السي فود</h2><ul><li><a href="#tuna-special"><span>بيتزا التونة</span><i></i><b>330</b></a></li><li><a href="#shrimp-pizza"><span>بيتزا الجمبري</span><i></i><b>480</b></a></li></ul><h2>الكلاسيك</h2><ul><li><a href="#classic-margherita"><span>مارجريتا كلاسيك</span><i></i><b>190</b></a></li><li><a href="#verde-veggie"><span>فيردي فيجي</span><i></i><b>220</b></a></li><li><a href="#four-cheese-bouquet"><span>فور تشيز بوكيه</span><i></i><b>280</b></a></li><li><a href="#truffle-pizza"><span>بيتزا الترافل</span><i></i><b>320</b></a></li></ul><h2>كوّن بيتزتك</h2><ul><li><a href="#half"><span>النصف والنصف</span><i></i><em>حسب الأنواع</em></a></li><li><a href="#seasons"><span>الفور سيزون</span><i></i><em>حسب الأنواع</em></a></li></ul><h2>الحلو</h2><ul><li><a href="#nutella-paradise"><span>نوتيلا بارادايس</span><i></i><b>280</b></a></li></ul>
@@ -230,14 +241,13 @@ svg{width:18px;height:18px;flex:none}
 <section class="now"><h2>خلصت اختيارك؟</h2><p id="now-sum"></p><button type="button" data-order>اطلب الآن</button></section></main>
 <footer><img class="brand" src="img/logo.webp" alt="" width="640" height="118" loading="lazy"><p class="phones"><a dir="ltr" href="tel:+201041098496">01041098496</a><a dir="ltr" href="tel:+201041098497">01041098497</a></p><address>المنصورة – ش 6 أكتوبر، متفرع من أحمد ماهر، بجوار مسجد 6 أكتوبر</address><a dir="ltr" href="https://www.instagram.com/mio.pizza.eg">@mio.pizza.eg</a></footer>
 <div class="bar"><button id="open" type="button" data-order hidden>شوف طلبك <b></b><i></i></button><a class="call" data-primary href="tel:+201041098496" aria-label="اتصل واطلب 01041098496"><em>اتصل<u> واطلب</u></em> <span dir="ltr">01041098496</span></a></div>
-<dialog id="order" aria-labelledby="ot" data-wa="201041098496"><div class="slip"><div class="paper"><h2 id="ot">طلبك</h2><div class="none"><p>لسه ما اخترتش حاجة. ارجع للمنيو ودوس «ضيف للطلب».</p><button type="button" id="choose">اختار من المنيو</button></div><ul id="lines"></ul>
-<form><p class="sum"><span>إجمالي الأصناف</span><span><b id="sum"></b> جنيه</span></p><p id="byweight" hidden>البوراتا سعرها حسب الوزن، ومش محسوبة في الإجمالي.</p>
+<dialog id="order" aria-labelledby="ot" data-wa="201041098496"><div class="slip"><div class="paper"><h2 id="ot" tabindex="-1">طلبك</h2><div class="none"><p>لسه ما اخترتش حاجة. ارجع للمنيو ودوس «ضيف للطلب».</p><button type="button" id="choose">اختار من المنيو</button></div><form><ul id="lines"></ul><p id="byweight" hidden>البوراتا سعرها حسب الوزن، ومش محسوبة في الإجمالي.</p>
 <fieldset aria-label="طريقة الاستلام"><label><input type="radio" name="way" value="توصيل" checked>توصيل</label><label><input type="radio" name="way" value="استلام من الفرع">استلام من الفرع</label></fieldset>
 <label class="f">رقم الموبايل<input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" maxlength="20" required aria-describedby="phone-err" placeholder="01xxxxxxxxx"></label><p id="phone-err" role="alert" hidden>اكتب رقم موبايل صح: 11 رقم يبدأ بـ010 أو 011 أو 012 أو 015.</p>
 <label class="f">الاسم (اختياري)<input id="f-name" name="name" autocomplete="name" maxlength="60"></label>
 <label class="f" id="addr">العنوان (اختياري)<textarea id="f-address" name="address" rows="2" autocomplete="street-address" maxlength="250"></textarea></label>
 <label class="f">ملاحظات على الطلب كله (اختياري)<textarea id="f-notes" name="notes" rows="2" maxlength="250" placeholder="مثلًا: اتصل قبل ما توصل"></textarea></label>
-<a id="send" target="_blank" rel="noopener" href="https://wa.me/201041098496">ابعت الطلب على واتساب</a><p class="hint">واتساب هيفتح والطلب مكتوب، ودوس إرسال هناك.</p>
+<div class="pay"><p class="sum"><span>إجمالي الأصناف</span><span><b id="sum"></b> جنيه</span></p><a id="send" target="_blank" rel="noopener" href="https://wa.me/201041098496">ابعت الطلب على واتساب</a></div><p class="hint">واتساب هيفتح والطلب مكتوب، ودوس إرسال هناك.</p>
 <p class="row"><button type="button" data-close>كمّل اختيار</button><button type="button" id="clear">امسح الطلب</button></p></form></div><img class="clip" src="img/clip.webp" alt="" width="240" height="329">
 <button type="button" class="shut" id="shut" data-close aria-label="اقفل الطلب">×</button></div></dialog>
 <dialog id="pick" aria-labelledby="pick-name"><form class="paper"><div class="scroll"><div class="top"><div id="pick-pic"></div><div><h2 id="pick-name"></h2><p id="pick-en" class="en" dir="ltr"></p></div></div>
@@ -328,11 +338,11 @@ else if(d.line){const l=C[d.line],gone=l.q+ +d.d<1;l.q=Math.min(99,l.q+ +d.d);if
 else if(d.edit)pick(C[d.edit].k,'',C[d.edit]);
 else if(d.n){num=Math.min(99,Math.max(1,num+ +d.n));price()}
 else if('close' in d)b.closest('dialog').close();
-else if('order' in d){D.showModal();D.scrollTop=0}});
+else if('order' in d){D.showModal();$('#ot').focus({preventScroll:true});D.scrollTop=0}});
 for(const w of [D,P,W])w.addEventListener('click',e=>{if(e.target===w)w.close()});
 $('#choose').onclick=()=>{D.close();$('main .sec').scrollIntoView()};
 $('#clear').onclick=()=>{C=[];draw()};F.addEventListener('input',()=>{link();if($('#f-phone').hasAttribute('aria-invalid'))check(true)});$('#f-phone').addEventListener('blur',e=>{if(e.target.value)check(true)});
-F.addEventListener('submit',e=>e.preventDefault());$('#send').addEventListener('click',e=>{link();if(!check(true)){e.preventDefault();$('#f-phone').focus()}});draw();
+F.addEventListener('submit',e=>e.preventDefault());$('#send').addEventListener('click',e=>{link();if(!check(true)){e.preventDefault();const i=$('#f-phone');i.focus({preventScroll:true});i.scrollIntoView({block:'center'})}});draw();
 // keep typed details when a hosted preview reloads itself
 const H=window.claude?.hot;H?.snapshot?.(()=>Object.fromEntries(new FormData(F)));H?.ready?.(d=>{for(const k of ['way','phone','name','address','notes'])if(d?.[k])F.elements[k].value=d[k];link()})})();
 </script></body></html>
